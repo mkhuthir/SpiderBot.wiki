@@ -17,6 +17,8 @@
 
 [Robotis OpenCM9.04 Controller](https://emanual.robotis.com/docs/en/parts/controller/opencm904/)
 
+![OpenCM9.04](https://emanual.robotis.com/assets/images/parts/controller/opencm904/opencm904_product.png)
+
 ## Software Framework
 
 [Robotis DYNAMIXEL Workbench](https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_workbench/)
