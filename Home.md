@@ -11,7 +11,6 @@
 ![OpenCR 1.0](https://emanual.robotis.com/assets/images/parts/controller/opencr10/opencr_pinout.png)
 
 [Robotis CM-700 Controller](https://emanual.robotis.com/docs/en/parts/controller/cm-700/)
-
 ![CM-700](https://emanual.robotis.com/assets/images/parts/controller/cm-700/cm-700_product.jpg)
 
 
