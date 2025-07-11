@@ -6,6 +6,7 @@
 
 ## Controllers
 ![OpenCR 1.0](https://emanual.robotis.com/assets/images/parts/controller/opencr10/opencr_product.png)
+
 [Robotis OpenCR 1.0](https://emanual.robotis.com/docs/en/parts/controller/opencr10/)
 
 [Robotis CM-700 Controller](https://emanual.robotis.com/docs/en/parts/controller/cm-700/)
