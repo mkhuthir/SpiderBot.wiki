@@ -7,7 +7,7 @@
 [Robotis AX-18A eManual](https://emanual.robotis.com/docs/en/dxl/ax/ax-18a/)
 
 ## Controllers
-![OpenCR 1.0](https://emanual.robotis.com/assets/images/parts/controller/opencr10/opencr_product.png)
+![OpenCR 1.0](https://emanual.robotis.com/assets/images/parts/controller/opencr10/opencr_pinout.png)
 
 [Robotis OpenCR 1.0](https://emanual.robotis.com/docs/en/parts/controller/opencr10/)
 
