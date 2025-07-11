@@ -9,6 +9,8 @@
 
 [Robotis OpenCR 1.0](https://emanual.robotis.com/docs/en/parts/controller/opencr10/)
 
+![CM-700](https://emanual.robotis.com/assets/images/parts/controller/cm-700/cm-700_product.jpg)
+
 [Robotis CM-700 Controller](https://emanual.robotis.com/docs/en/parts/controller/cm-700/)
 
 [Robotis OpenCM9.04 Controller](https://emanual.robotis.com/docs/en/parts/controller/opencm904/)
