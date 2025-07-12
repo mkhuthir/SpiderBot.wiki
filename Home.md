@@ -19,6 +19,12 @@
 
 ![OpenCM9.04](https://emanual.robotis.com/assets/images/parts/controller/opencm904/opencm904_product.png)
 
+## Sensors
+
+[Robotis AX-S1](https://emanual.robotis.com/docs/en/parts/sensor/ax-s1/)
+
+![ROBOTIS AX-S1 Sensor](https://emanual.robotis.com/assets/images/parts/sensors/ax-s1_product.png)
+
 ## Software Framework
 
 [Robotis DYNAMIXEL Workbench](https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_workbench/)
