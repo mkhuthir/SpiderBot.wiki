@@ -9,6 +9,8 @@ YouTube Video:
    
    A hexapod spider robot controlled by [Robotis CM-700 controller](http://support.robotis.com/en/product/auxdevice/controller/cm700_manual.htm), motorized by twenty [Robotis Dynamixel AX-18A servos](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm), and one [Robotis AX-S1 integrated sensor](http://support.robotis.com/en/product/auxdevice/sensor/dxl_ax_s1.htm) mounted on its head. The robot frame is a slightly modified TrossenRobotics ABS PhantomX kit.
  
+***
+
 
 # Robot Controller (Robotis CM-700):
 
@@ -17,6 +19,8 @@ There are many options of robotic controllers in the market and it is a great fu
 What I like about CM-700 is its compact design, the low-power 8-bit AVR RISC-based microcontroller (ATMEL ATMEGA2561) which is widely used in many applications including Arduino boards, its big number of ports, and the very user friendly RoboPlus software.
 
 # Battery:
+
+***
 
 ## Servos
 
@@ -43,7 +47,10 @@ What I like about CM-700 is its compact design, the low-power 8-bit AVR RISC-bas
 
 ![ROBOTIS AX-S1 Sensor](https://emanual.robotis.com/assets/images/parts/sensors/ax-s1_product.png)
 
+***
+
 ## Software Framework
 
 [Robotis DYNAMIXEL Workbench](https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_workbench/)
+
 [Dynamixel-workbench GitHub](https://github.com/ROBOTIS-GIT/dynamixel-workbench)
