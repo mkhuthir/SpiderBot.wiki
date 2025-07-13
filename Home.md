@@ -46,3 +46,4 @@ What I like about CM-700 is its compact design, the low-power 8-bit AVR RISC-bas
 ## Software Framework
 
 [Robotis DYNAMIXEL Workbench](https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_workbench/)
+[Dynamixel-workbench GitHub](https://github.com/ROBOTIS-GIT/dynamixel-workbench)
