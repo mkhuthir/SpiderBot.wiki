@@ -38,7 +38,16 @@ There are many options of robotic controllers in the market and it is a great fu
 
 ![ROBOTIS AX-S1 Sensor](https://emanual.robotis.com/assets/images/parts/sensors/ax-s1_product.png)
 
-***
+# Programming Hardware:
+
+![Robotis LN-101](https://emanual.robotis.com/assets/images/parts/interface/ln101.jpg)
+
+[Robotis LN-101](https://emanual.robotis.com/docs/en/parts/interface/ln-101/)
+
+# Programming Software 
+
+(Robotis RoboPlus 1.x and 2.x):
+
 
 ## Software Framework
 
