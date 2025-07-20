@@ -7,7 +7,7 @@ YouTube Video:
 [![MuthSpider video](http://img.youtube.com/vi/tW0A7SIOCcE/default.jpg)](http://www.youtube.com/watch?v=tW0A7SIOCcE)
 ==========
    
-   A hexapod spider robot controlled by OpenCR, CM-700, OpenCM, or Arduino with Robotis Shield. The robot is motorized by eighteen [Robotis Dynamixel AX-18A servos](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm), and has one [Robotis AX-S1 integrated sensor](http://support.robotis.com/en/product/auxdevice/sensor/dxl_ax_s1.htm) mounted on a turret that is motorized by 2 AX-18A. The robot frame is a slightly modified TrossenRobotics ABS PhantomX kit.
+   A hexapod spider robot that can be controlled by OpenCR, CM-700, OpenCM, or an Arduino with Robotis Shield. The robot is motorized by eighteen [Robotis Dynamixel AX-18A servos](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm), and has one [Robotis AX-S1 integrated sensor](http://support.robotis.com/en/product/auxdevice/sensor/dxl_ax_s1.htm) mounted on a turret that is motorized by two [Robotis Dynamixel AX-18A servos](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm) The robot frame is a slightly modified TrossenRobotics ABS PhantomX kit.
  
 ***
 
