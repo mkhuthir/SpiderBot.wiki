@@ -12,21 +12,9 @@ YouTube Video:
 ***
 
 
-# Robot Controller (Robotis CM-700):
+## The Robot Controller
 
-There are many options of robotic controllers in the market and it is a great fun to try it all. Initially I started this spider project using the 1st version of TrossenRobotics Arbotix controller with the open source software from the same company. Then I tried the ROBOTIS OpenCM9.04 open source controller along with its Arduino like IDE. Finally, I picked ROBOTIS CM-700 controller along with ROBOTIS RoboPlus Software. I’m not sure how long I will keep using it.
-
-What I like about CM-700 is its compact design, the low-power 8-bit AVR RISC-based microcontroller (ATMEL ATMEGA2561) which is widely used in many applications including Arduino boards, its big number of ports, and the very user friendly RoboPlus software.
-
-# Battery:
-
-***
-
-## Servos
-
-![AX-18A](https://emanual.robotis.com/assets/images/dxl/ax/ax-18f_product.jpg)
-
-[Robotis AX-18A eManual](https://emanual.robotis.com/docs/en/dxl/ax/ax-18a/)
+There are many options of robotic controllers in the market and it is a great fun to try it all. Initially I started this spider project using the 1st version of TrossenRobotics Arbotix controller with the open source software from the same company. Then I tried the ROBOTIS OpenCM9.04 open source controller along with its Arduino like IDE. Next, I picked ROBOTIS CM-700 controller along with ROBOTIS RoboPlus Software. and now I'm using Robotis OpenCR1.0 along with Dynamixel Workbench software framework.
 
 ## Controllers
 [Robotis OpenCR 1.0](https://emanual.robotis.com/docs/en/parts/controller/opencr10/)
@@ -40,6 +28,13 @@ What I like about CM-700 is its compact design, the low-power 8-bit AVR RISC-bas
 [Robotis OpenCM9.04 Controller](https://emanual.robotis.com/docs/en/parts/controller/opencm904/)
 
 ![OpenCM9.04](https://emanual.robotis.com/assets/images/parts/controller/opencm904/opencm904_product.png)
+
+
+## Servos
+
+![AX-18A](https://emanual.robotis.com/assets/images/dxl/ax/ax-18f_product.jpg)
+
+[Robotis AX-18A eManual](https://emanual.robotis.com/docs/en/dxl/ax/ax-18a/)
 
 ## Sensors
 
