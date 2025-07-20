@@ -1,7 +1,5 @@
 # SpiderBot Wiki
 
-# SpiderBot
-
 YouTube Video:
 
 [![MuthSpider video](http://img.youtube.com/vi/tW0A7SIOCcE/default.jpg)](http://www.youtube.com/watch?v=tW0A7SIOCcE)
@@ -14,6 +12,7 @@ YouTube Video:
 There are many options of robotic controllers in the market and it is a great fun to try it all. Initially I started this spider project using the 1st version of TrossenRobotics Arbotix controller with the open source software from the same company. Then I tried the ROBOTIS OpenCM9.04 open source controller along with its Arduino like IDE. Next, I picked ROBOTIS CM-700 controller along with ROBOTIS RoboPlus Software. and now I'm using Robotis OpenCR1.0 along with Dynamixel Workbench software framework.
 
 [Robotis OpenCR 1.0](https://emanual.robotis.com/docs/en/parts/controller/opencr10/)
+
 ![OpenCR 1.0](https://emanual.robotis.com/assets/images/parts/controller/opencr10/opencr_pinout.png)
 
 [Robotis CM-700 Controller](https://emanual.robotis.com/docs/en/parts/controller/cm-700/)
@@ -38,13 +37,13 @@ There are many options of robotic controllers in the market and it is a great fu
 
 ![ROBOTIS AX-S1 Sensor](https://emanual.robotis.com/assets/images/parts/sensors/ax-s1_product.png)
 
-# Programming Hardware:
+## Programming Hardware:
 
 [Robotis LN-101](https://emanual.robotis.com/docs/en/parts/interface/ln-101/)
 
 ![Robotis LN-101](https://emanual.robotis.com/assets/images/parts/interface/ln101.jpg)
 
-# Programming Software 
+## Programming Software 
 
 [Robotis RoboPlus 2.0 Manager](https://emanual.robotis.com/docs/en/software/rplus2/manager/)
 
