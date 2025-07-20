@@ -40,14 +40,13 @@ There are many options of robotic controllers in the market and it is a great fu
 
 # Programming Hardware:
 
-![Robotis LN-101](https://emanual.robotis.com/assets/images/parts/interface/ln101.jpg)
-
 [Robotis LN-101](https://emanual.robotis.com/docs/en/parts/interface/ln-101/)
+
+![Robotis LN-101](https://emanual.robotis.com/assets/images/parts/interface/ln101.jpg)
 
 # Programming Software 
 
-(Robotis RoboPlus 1.x and 2.x):
-
+[Robotis RoboPlus 2.0 Manager](https://emanual.robotis.com/docs/en/software/rplus2/manager/)
 
 ## Software Framework
 
