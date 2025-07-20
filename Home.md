@@ -8,15 +8,11 @@ YouTube Video:
 ==========
    
    A hexapod spider robot that can be controlled by OpenCR, CM-700, OpenCM, or an Arduino with Robotis Shield. The robot is motorized by eighteen [Robotis Dynamixel AX-18A servos](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm), and has one [Robotis AX-S1 integrated sensor](http://support.robotis.com/en/product/auxdevice/sensor/dxl_ax_s1.htm) mounted on a turret that is motorized by two [Robotis Dynamixel AX-18A servos](http://support.robotis.com/en/product/dynamixel/ax_series/ax-18f.htm) The robot frame is a slightly modified TrossenRobotics ABS PhantomX kit.
- 
-***
-
 
 ## The Robot Controller
 
 There are many options of robotic controllers in the market and it is a great fun to try it all. Initially I started this spider project using the 1st version of TrossenRobotics Arbotix controller with the open source software from the same company. Then I tried the ROBOTIS OpenCM9.04 open source controller along with its Arduino like IDE. Next, I picked ROBOTIS CM-700 controller along with ROBOTIS RoboPlus Software. and now I'm using Robotis OpenCR1.0 along with Dynamixel Workbench software framework.
 
-## Controllers
 [Robotis OpenCR 1.0](https://emanual.robotis.com/docs/en/parts/controller/opencr10/)
 ![OpenCR 1.0](https://emanual.robotis.com/assets/images/parts/controller/opencr10/opencr_pinout.png)
 
