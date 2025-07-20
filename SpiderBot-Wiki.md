@@ -21,9 +21,9 @@ There are many options of robotic controllers in the market and it is a great fu
 
 ## Servos
 
-![AX-18A](https://emanual.robotis.com/assets/images/dxl/ax/ax-18f_product.jpg)
-
 [Robotis AX-18A eManual](https://emanual.robotis.com/docs/en/dxl/ax/ax-18a/)
+
+![AX-18A](https://emanual.robotis.com/assets/images/dxl/ax/ax-18f_product.jpg)
 
 ## Sensors
 
